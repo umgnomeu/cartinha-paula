@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00072D">
+  <title>Para Paula ✦</title>
+  <style>
+    :root {
+      --night: #00072D;
+      --deep: #051650;
+      --blue: #0A2472;
+      --royal: #123499;
+      --paper: #f5f7ff;
+      --muted: #c4cde9;
+      --accent: #a9c7ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 48px 18px;
+      color: var(--paper);
+      background:
+        radial-gradient(ellipse at 15% 12%, rgba(18, 52, 153, .45), transparent 34%),
+        radial-gradient(ellipse at 90% 82%, rgba(10, 36, 114, .42), transparent 38%),
+        var(--night);
+      font-family: "AvantGarde", "Century Gothic", "Trebuchet MS", sans-serif;
+      line-height: 1.8;
+    }
+
+    .page {
+      width: min(100%, 760px);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--muted);
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: .28em;
+      font-size: .68rem;
+    }
+
+    .letter {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(28px, 6vw, 64px);
+      border: 1px solid rgba(169, 199, 255, .2);
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(5, 22, 80, .96), rgba(3, 12, 53, .98));
+      box-shadow: 0 24px 80px rgba(0, 0, 0, .32);
+    }
+
+    .letter::before,
+    .letter::after {
+      content: "";
+      position: absolute;
+      width: 170px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(169, 199, 255, .55), transparent);
+      transform: rotate(-35deg);
+      pointer-events: none;
+    }
+
+    .letter::before { top: 38px; right: -48px; }
+    .letter::after { bottom: 48px; left: -70px; }
+
+    .top-mark {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 34px;
+      color: var(--accent);
+      font-size: .72rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    .top-mark::before,
+    .top-mark::after {
+      content: "";
+      width: 34px;
+      height: 1px;
+      background: rgba(169, 199, 255, .5);
+    }
+
+    h1 {
+      margin: 0 0 30px;
+      color: #fff;
+      font-size: clamp(1.7rem, 5vw, 2.25rem);
+      font-weight: 500;
+      letter-spacing: -.04em;
+      text-align: center;
+    }
+
+    p {
+      position: relative;
+      margin: 0 0 1.25em;
+      color: #e5eaff;
+      font-size: clamp(.94rem, 2vw, 1.02rem);
+      font-weight: 400;
+    }
+
+    .quote {
+      max-width: 520px;
+      margin: 0 auto 34px;
+      padding: 18px 22px;
+      border-top: 1px solid rgba(169, 199, 255, .28);
+      border-bottom: 1px solid rgba(169, 199, 255, .28);
+      color: #d7e2ff;
+      text-align: center;
+    }
+
+    .quote blockquote {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.05rem, 2.8vw, 1.25rem);
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    .quote cite {
+      display: block;
+      margin-top: 10px;
+      color: var(--muted);
+      font-family: "AvantGarde", "Century Gothic", sans-serif;
+      font-size: .65rem;
+      font-style: normal;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .signature {
+      margin-top: 2rem;
+      color: #fff;
+      text-align: center;
+    }
+
+    .heart {
+      display: block;
+      margin-top: 8px;
+      color: var(--accent);
+      font-size: 1.25rem;
+    }
+
+    .footer {
+      padding: 26px 12px 0;
+      text-align: center;
+      color: rgba(196, 205, 233, .72);
+      font-size: .72rem;
+      letter-spacing: .12em;
+    }
+
+    .gift-link-wrap {
+      position: relative;
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .tardis-link {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 20px;
+      border: 1px solid rgba(169, 199, 255, .45);
+      border-radius: 999px;
+      color: #eef3ff;
+      background: rgba(18, 52, 153, .28);
+      text-decoration: none;
+      font-size: .72rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      transition: background .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .tardis-link:hover {
+      background: rgba(18, 52, 153, .58);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 520px) {
+      body { padding: 20px 12px; }
+      .letter { border-radius: 16px; }
+      .top-mark { margin-bottom: 26px; }
+      p { line-height: 1.85; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">Uma pequena mensagem para você</p>
+
+    <article class="letter">
+      <div class="top-mark">Uma lembrança</div>
+      <aside class="quote" aria-label="Citação de Julio Cortázar">
+        <blockquote>“Andábamos sin buscarnos, pero sabiendo que andábamos para encontrarnos.”</blockquote>
+        <cite>Julio Cortázar · Rayuela</cite>
+      </aside>
+      <h1>Paula,</h1>
+
+      <p>Dizem que alguns dos melhores presentes que a vida nos dá não vêm embrulhados, não cabem em caixas e nem precisam de laços. Às vezes, eles chegam na forma de pessoas. E eu acho que conhecer você foi um desses presentes que a vida, de maneira muito bonita, resolveu me entregar.</p>
+
+      <p>Foi muito bom conhecer você, mas, principalmente, conhecer um pouco da sua história. Saber de onde vem tanta força, conhecer suas experiências, suas conquistas e também perceber tudo aquilo que você carrega consigo. É muito bonito observar o cuidado que você deposita nas coisas e nas pessoas ao seu redor, a dedicação com que faz tudo acontecer e o empenho que coloca até naqueles dias em que o cansaço pesa e as coisas parecem um pouco mais difíceis.</p>
+
+      <p>Talvez você nem perceba, mas existe muita beleza na maneira como você continua, como se dedica, como enfrenta os desafios e encontra forças para seguir construindo tantas coisas. Eu admiro muito a mulher que você é, mas admiro ainda mais a mulher que você vem se tornando a cada dia. Espero que nunca lhe faltem motivos para reconhecer a própria força e sentir orgulho de tudo o que já conquistou, inclusive das batalhas que ninguém além de você conhece.</p>
+
+      <p>Do fundo do meu coração, desejo que a vida seja generosa com você. Que os caminhos sejam leves, que as oportunidades sejam abundantes e que nunca faltem motivos para sorrir. Que 2027 seja um ano de realizações, de portas abertas e, principalmente, de sonhos saindo do papel. Que cada meta encontre seu caminho até a realidade e que você possa colher tudo aquilo que vem plantando com tanto esforço e dedicação.</p>
+
+      <p>Espero que a vida me permita ver muitas dessas conquistas acontecendo, porque vai ser muito bom saber que você está realizando tudo aquilo que tanto deseja. Estarei sempre na torcida, aplaudindo cada vitória, porque você merece o mundo inteiro e todas as coisas extraordinárias que ele puder oferecer.</p>
+
+      <p>E não poderia deixar de agradecer por ter me apresentado ao universo de Doctor Who. Talvez você nem imagine, mas aquele convite para conhecer esse universo acabou despertando algo que foi muito além de simplesmente assistir a uma série. Foi a partir dali que nasceu a ideia do Tardis Play e que todo esse projeto se tornou possível. É curioso pensar em como uma indicação, uma conversa ou um pequeno gesto pode abrir portas para coisas que sequer imaginávamos construir. Então saiba que tudo isso tem um pedacinho seu, em cada pequeno detalhe.</p>
+
+      <p>Quero que saiba que fico muito feliz por ter cruzado seu caminho e por ter tido a oportunidade de conhecer a pessoa que existe por trás de tantas responsabilidades, compromissos e tarefas. Que você nunca perca essa força, essa sensibilidade e esse cuidado tão seus. E que, mesmo nos dias difíceis, consiga enxergar o quanto é especial e o quanto ainda tem de incrível para viver.</p>
+
+      <p>Obrigada por ter sido um desses presentes que a vida entrega sem embrulho, mas que a gente guarda com muito carinho.</p>
+
+      <p class="signature">Com muito carinho e os melhores desejos para o seu novo ano.<span class="heart">♡</span></p>
+
+      <div class="gift-link-wrap">
+        <a class="tardis-link" href="https://tardis-play.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Abra seu presente no TARDIS PLAY">Abra seu presente ↗</a>
+      </div>
+    </article>
+
+    <footer class="footer">
+      <div>UMA PEQUENA PARTE DO UNIVERSO, COM CARINHO</div>
+    </footer>
+  </main>
+</body>
+</html>
